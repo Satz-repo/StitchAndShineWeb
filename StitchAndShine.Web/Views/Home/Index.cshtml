@@ -1,4 +1,4 @@
-@model IEnumerable<StitchAndShine.Web.Models.Item>
+@model StitchAndShine.Web.Models.HomeViewModel
 
 @{
     Layout = "_Layout";
@@ -20,18 +20,26 @@
 
 <section id="collections" class="collections container">
     <h2>Featured Products</h2>
+    
     <div class="grid">
-        @for (int i = 1; i <= 6; i++)
+        @if (Model.Products != null && Model.Products.Count > 0)
         {
-            <article class="card">
-                <img src="https://via.placeholder.com/320x240.png?text=Product+@i" alt="Product @i" />
-                <div class="card-body">
-                    <h3>Elegant Piece @i</h3>
-                    <p class="price">₹@((49 + i * 12).ToString())</p>
-                    <p class="desc">Delicate details and timeless finish — suitable for everyday wear and special occasions.</p>
-                    <a class="btn small" href="#">View</a>
-                </div>
-            </article>
+            @foreach (var product in Model.Products)
+            {
+                <article class="card">
+                    <img src="@product.ImageUrl" alt="@product.Title" />
+                    <div class="card-body">
+                        <h3>@(!string.IsNullOrEmpty(product.Title) ? product.Title : product.Name)</h3>
+                        <p class="price">₹@product.Price</p>
+                        <p class="desc">@product.Description</p>
+                        <a class="btn small" href="#">View</a>
+                    </div>
+                </article>
+            }
+        }
+        else
+        {
+            <p>No products available at the moment.</p>
         }
     </div>
 </section>
@@ -53,4 +61,3 @@
         </div>
     </div>
 </footer>
-

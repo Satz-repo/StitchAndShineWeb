@@ -21,14 +21,7 @@
         <div class="container">
             <nav class="nav">
                 <a href="@Url.Action("Index","Home")">Home</a>
-                <div class="dropdown">
-                    <a href="@Url.Action("Index","Catalog")" class="dropbtn">Catalog</a>
-                    <div class="dropdown-content">
-                        <a href="@Url.Action("Necklaces","Catalog")">Necklaces</a>
-                        <a href="@Url.Action("LongNecklace","Catalog")">Long Necklace</a>
-                        <a href="@Url.Action("InvisibleChain","Catalog")">Invisible Chain</a>
-                    </div>
-                </div>
+                @await Component.InvokeAsync("ProductMenu")
                 <a href="@Url.Action("Contact","Info")">Contact</a>
                 <a href="@Url.Action("Terms","Info")">Terms &amp; Conditions</a>
                 <a href="@Url.Action("Shipping","Info")">Shipping Policy</a>

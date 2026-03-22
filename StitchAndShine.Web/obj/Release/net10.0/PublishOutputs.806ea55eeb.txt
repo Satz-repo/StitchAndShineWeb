@@ -1,0 +1,15 @@
+C:\Users\admin\Documents\Satz\StitchAndShineWeb\StitchAndShine.Web\bin\Release\net10.0\publish\StitchAndShine.Web.exe
+C:\Users\admin\Documents\Satz\StitchAndShineWeb\StitchAndShine.Web\bin\Release\net10.0\publish\appsettings.Development.json
+C:\Users\admin\Documents\Satz\StitchAndShineWeb\StitchAndShine.Web\bin\Release\net10.0\publish\appsettings.json
+C:\Users\admin\Documents\Satz\StitchAndShineWeb\StitchAndShine.Web\bin\Release\net10.0\publish\ProdcutDetails.json
+C:\Users\admin\Documents\Satz\StitchAndShineWeb\StitchAndShine.Web\bin\Release\net10.0\publish\StitchAndShine.Web.dll
+C:\Users\admin\Documents\Satz\StitchAndShineWeb\StitchAndShine.Web\bin\Release\net10.0\publish\StitchAndShine.Web.deps.json
+C:\Users\admin\Documents\Satz\StitchAndShineWeb\StitchAndShine.Web\bin\Release\net10.0\publish\StitchAndShine.Web.runtimeconfig.json
+C:\Users\admin\Documents\Satz\StitchAndShineWeb\StitchAndShine.Web\bin\Release\net10.0\publish\StitchAndShine.Web.pdb
+C:\Users\admin\Documents\Satz\StitchAndShineWeb\StitchAndShine.Web\bin\Release\net10.0\publish\Azure.Core.dll
+C:\Users\admin\Documents\Satz\StitchAndShineWeb\StitchAndShine.Web\bin\Release\net10.0\publish\Azure.Storage.Blobs.dll
+C:\Users\admin\Documents\Satz\StitchAndShineWeb\StitchAndShine.Web\bin\Release\net10.0\publish\Azure.Storage.Common.dll
+C:\Users\admin\Documents\Satz\StitchAndShineWeb\StitchAndShine.Web\bin\Release\net10.0\publish\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\admin\Documents\Satz\StitchAndShineWeb\StitchAndShine.Web\bin\Release\net10.0\publish\System.ClientModel.dll
+C:\Users\admin\Documents\Satz\StitchAndShineWeb\StitchAndShine.Web\bin\Release\net10.0\publish\System.IO.Hashing.dll
+C:\Users\admin\Documents\Satz\StitchAndShineWeb\StitchAndShine.Web\bin\Release\net10.0\publish\System.Memory.Data.dll

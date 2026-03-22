@@ -1,0 +1,66 @@
+{
+  "Home": [
+    {
+      "Id": 1,
+      "Tittle": "Temple Collection - 1",
+      "Price": 100,
+      "Desc": "Temple Collection for beautiful day"
+    },
+    {
+      "Id": 2,
+      "Tittle": "Temple Collection - 2",
+      "Price": 100,
+      "Desc": "Temple Collection for beautiful day"
+    },
+    {
+      "Id": 3,
+      "Tittle": "Temple Collection - 3",
+      "Price": 100,
+      "Desc": "Temple Collection for beautiful day"
+    },
+    {
+      "Id": 4,
+      "Tittle": "Temple Collection - 4",
+      "Price": 100,
+      "Desc": "Temple Collection for beautiful day"
+    }
+  ],
+  "Neck Lace": {
+    "Invisible Chain": [
+      {
+        "Id": 1,
+        "Tittle": "Invisible Chain - 1",
+        "Price": 10,
+        "Desc": "Invisible Chain Collection for beautiful day"
+      }
+    ],
+    "Rajvathi Collection": [
+      {
+        "Id": 1,
+        "Tittle": "Rajvathi Chain - 1",
+        "Price": 10,
+        "Desc": "Rajvathi Collection for beautiful day"
+      },
+      {
+        "Id": 2,
+        "Tittle": "Rajvathi Chain - 2",
+        "Price": 20,
+        "Desc": "Rajvathi Collection for beautiful day"
+      },
+      {
+        "Id": 3,
+        "Tittle": "Rajvathi Chain - 3",
+        "Price": 30,
+        "Desc": "Rajvathi Collection for beautiful day"
+      }
+    ],
+    "Temple Collection": [
+      {
+        "Id": 1,
+        "Tittle": "Temple Chain - 1",
+        "Price": 10,
+        "Desc": "Temple Collection for beautiful day"
+      }
+    ]
+  }
+}

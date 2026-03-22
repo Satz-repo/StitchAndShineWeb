@@ -1,0 +1,24 @@
+@model List<StitchAndShine.Web.Models.MenuItem>
+
+@if (Model != null && Model.Count > 0)
+{
+    <div class="product-nav-menu">
+        <ul>
+            @foreach (var menuItem in Model)
+            {
+                <li class="menu-item">
+                    <span class="menu-link">@menuItem.Name</span>
+                    @if (menuItem.SubItems != null && menuItem.SubItems.Count > 0)
+                    {
+                        <ul class="submenu">
+                            @foreach (var subMenu in menuItem.SubItems)
+                            {
+                                <li><a href="@Url.Action("Collection", "Catalog", new { collection = menuItem.Name, subcollection = subMenu.Name })">@subMenu.Name</a></li>
+                            }
+                        </ul>
+                    }
+                </li>
+            }
+        </ul>
+    </div>
+}

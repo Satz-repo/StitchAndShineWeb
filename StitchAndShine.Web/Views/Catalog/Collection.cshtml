@@ -1,0 +1,43 @@
+@model List<StitchAndShine.Web.Models.Product>
+
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = (string)ViewData["CollectionName"] + " - Stitch & Shine";
+    var collectionName = ViewData["CollectionName"] as string;
+    var parentCollection = ViewData["ParentCollection"] as string;
+}
+
+<section class="collection-header">
+    <div class="container">
+        <h1>@collectionName</h1>
+        <p class="breadcrumb"><a href="@Url.Action("Index","Home")">Home</a> > <a href="#">@parentCollection</a> > @collectionName</p>
+    </div>
+</section>
+
+<section class="collection-products container">
+    @if (Model != null && Model.Count > 0)
+    {
+        <div class="products-grid">
+            @foreach (var product in Model)
+            {
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="@product.ImageUrl" alt="@product.Title" loading="lazy" />
+                    </div>
+                    <div class="product-body">
+                        <h3>@(!string.IsNullOrEmpty(product.Title) ? product.Title : product.Name)</h3>
+                        <p class="price">₹@product.Price</p>
+                        <p class="desc">@product.Description</p>
+                        <a class="btn small" href="#">View Details</a>
+                    </div>
+                </article>
+            }
+        </div>
+    }
+    else
+    {
+        <div class="no-products">
+            <p>No products found in this collection.</p>
+        </div>
+    }
+</section>

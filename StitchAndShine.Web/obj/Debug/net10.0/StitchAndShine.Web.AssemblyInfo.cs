@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("StitchAndShine.Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4efba0254c55529100ad0a3208aebe231e9591e6")]
 [assembly: System.Reflection.AssemblyProductAttribute("StitchAndShine.Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("StitchAndShine.Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

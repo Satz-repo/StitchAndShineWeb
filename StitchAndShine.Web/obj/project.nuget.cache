@@ -1,8 +1,16 @@
 {
   "version": 2,
-  "dgSpecHash": "y82Vjmi7gi8=",
+  "dgSpecHash": "SrmJXerpywg=",
   "success": true,
-  "projectFilePath": "C:\\Users\\vmadmin7aHGR6De\\source\\repos\\StitchAndShine\\StitchAndShine.Web\\StitchAndShine.Web.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\admin\\Documents\\Satz\\StitchAndShineWeb\\StitchAndShine.Web\\StitchAndShine.Web.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\admin\\.nuget\\packages\\azure.core\\1.39.0\\azure.core.1.39.0.nupkg.sha512",
+    "C:\\Users\\admin\\.nuget\\packages\\azure.storage.blobs\\12.20.0\\azure.storage.blobs.12.20.0.nupkg.sha512",
+    "C:\\Users\\admin\\.nuget\\packages\\azure.storage.common\\12.19.0\\azure.storage.common.12.19.0.nupkg.sha512",
+    "C:\\Users\\admin\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\1.1.1\\microsoft.bcl.asyncinterfaces.1.1.1.nupkg.sha512",
+    "C:\\Users\\admin\\.nuget\\packages\\system.clientmodel\\1.0.0\\system.clientmodel.1.0.0.nupkg.sha512",
+    "C:\\Users\\admin\\.nuget\\packages\\system.io.hashing\\6.0.0\\system.io.hashing.6.0.0.nupkg.sha512",
+    "C:\\Users\\admin\\.nuget\\packages\\system.memory.data\\1.0.2\\system.memory.data.1.0.2.nupkg.sha512"
+  ],
   "logs": []
 }

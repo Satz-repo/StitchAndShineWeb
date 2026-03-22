@@ -1,0 +1,5 @@
+{
+    "appService.preDeployTask": "publish-release",
+    "appService.deploySubpath": "StitchAndShine.Web\\bin\\Release\\net10.0\\publish",
+    "appService.defaultWebAppToDeploy": "/subscriptions/06ecd1ac-59d3-4ba9-9c09-e44d19482f74/resourceGroups/rg-stitch-and-shine/providers/Microsoft.Web/sites/StitchAndShineWeb"
+}
