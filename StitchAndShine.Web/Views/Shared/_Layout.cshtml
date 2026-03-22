@@ -1,0 +1,57 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - StitchAndShine</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <div class="brand">Stitch &amp; Shine</div>
+            <form class="header-search" method="get" action="@Url.Action("Search","Catalog")">
+                <input type="search" name="q" placeholder="Search products, e.g. necklace" aria-label="Search" />
+                <button type="submit">Search</button>
+            </form>
+        </div>
+    </header>
+
+    <nav class="site-menu">
+        <div class="container">
+            <nav class="nav">
+                <a href="@Url.Action("Index","Home")">Home</a>
+                <div class="dropdown">
+                    <a href="@Url.Action("Index","Catalog")" class="dropbtn">Catalog</a>
+                    <div class="dropdown-content">
+                        <a href="@Url.Action("Necklaces","Catalog")">Necklaces</a>
+                        <a href="@Url.Action("LongNecklace","Catalog")">Long Necklace</a>
+                        <a href="@Url.Action("InvisibleChain","Catalog")">Invisible Chain</a>
+                    </div>
+                </div>
+                <a href="@Url.Action("Contact","Info")">Contact</a>
+                <a href="@Url.Action("Terms","Info")">Terms &amp; Conditions</a>
+                <a href="@Url.Action("Shipping","Info")">Shipping Policy</a>
+                <a href="@Url.Action("RefundDamage","Info")">Refund &amp; Damage Policy</a>
+                <a href="@Url.Action("Privacy","Info")">Privacy Policy</a>
+            </nav>
+        </div>
+    </nav>
+
+    <main>
+        @RenderBody()
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>
+                <strong>Stitch &amp; Shine</strong>
+                <p>Small atelier — handcrafted jewelry</p>
+            </div>
+            <div>
+                © @DateTime.Now.Year Stitch &amp; Shine
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,56 @@
+@model IEnumerable<StitchAndShine.Web.Models.Item>
+
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "Handcrafted Jewelry";
+}
+
+
+<section class="hero">
+    <div class="container hero-inner">
+        <div class="hero-text">
+            <h1>Handcrafted Jewelry With Soul</h1>
+            <p>Designed with care, crafted for moments. Explore our curated collection of necklaces, rings and more.</p>
+        </div>
+        <div class="hero-image">
+            <img src="https://via.placeholder.com/520x360.png?text=Featured+Product" alt="Featured product" />
+        </div>
+    </div>
+</section>
+
+<section id="collections" class="collections container">
+    <h2>Featured Products</h2>
+    <div class="grid">
+        @for (int i = 1; i <= 6; i++)
+        {
+            <article class="card">
+                <img src="https://via.placeholder.com/320x240.png?text=Product+@i" alt="Product @i" />
+                <div class="card-body">
+                    <h3>Elegant Piece @i</h3>
+                    <p class="price">₹@((49 + i * 12).ToString())</p>
+                    <p class="desc">Delicate details and timeless finish — suitable for everyday wear and special occasions.</p>
+                    <a class="btn small" href="#">View</a>
+                </div>
+            </article>
+        }
+    </div>
+</section>
+
+<section id="about" class="about container">
+    <h2>About Stitch & Shine</h2>
+    <p>We are a small atelier focused on traditional techniques and modern design. Each piece is inspected by hand and packaged with care.</p>
+</section>
+
+<footer id="contact" class="site-footer">
+    <div class="container footer-inner">
+        <div>
+            <strong>Stitch & Shine</strong>
+            <p>Email: hello@stitchandshine.example</p>
+        </div>
+        <div class="social">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+        </div>
+    </div>
+</footer>
+

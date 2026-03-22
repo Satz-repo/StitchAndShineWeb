@@ -1,0 +1,24 @@
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "Catalog";
+}
+
+<div class="container">
+    <h1>Catalog</h1>
+
+    @if (ViewData["Query"] is string q && !string.IsNullOrWhiteSpace(q))
+    {
+        <h2>Search results for "@q"</h2>
+        <p class="muted">This is a placeholder search. Implement server-side search to return matching products.</p>
+        <!-- TODO: render real search results here -->
+    }
+    else
+    {
+        <p>Browse our curated categories.</p>
+        <ul class="catalog-list">
+            <li><a href="@Url.Action("Necklaces","Catalog")">Necklaces</a></li>
+            <li><a href="@Url.Action("LongNecklace","Catalog")">Long Necklace</a></li>
+            <li><a href="@Url.Action("InvisibleChain","Catalog")">Invisible Chain</a></li>
+        </ul>
+    }
+</div>

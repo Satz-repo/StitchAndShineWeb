@@ -1,0 +1,21 @@
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "Long Necklace";
+}
+
+<div class="container">
+    <h1>Long Necklace</h1>
+    <p>Long, elegant styles perfect for layering.</p>
+    <div class="grid">
+        @for (int i = 1; i <= 3; i++)
+        {
+            <article class="card">
+                <img src="https://via.placeholder.com/320x240.png?text=Long+Necklace+@i" alt="Long Necklace @i" />
+                <div class="card-body">
+                    <h3>Long Necklace @i</h3>
+                    <p class="price">₹@((79 + i * 15).ToString())</p>
+                </div>
+            </article>
+        }
+    </div>
+</div>
