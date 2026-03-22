@@ -19,7 +19,7 @@ namespace StitchAndShine.Web.Controllers
             _environment = environment;
         }
 
-        public async Task<IActionResult> DebugHome()
+        public async Task<IActionResult> Home()
         {
             var connectionString = _configuration.GetValue<string>("AzureStorage:ConnectionString");
             var containerName = _configuration.GetValue<string>("AzureStorage:ContainerName");
